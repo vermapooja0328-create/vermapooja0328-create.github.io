@@ -1,0 +1,17 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.pixelnest.pdftools",
+      "sha256_cert_fingerprints": [
+        "2D:1F:B2:B9:6D:DF:10:E0:E7:04:75:9E:BA:E8:D7:0E:9D:5E:EA:30:6A:0C:3B:0A:17:85:6E:2D:20:21:96:B2",
+        "76:94:CF:2D:AA:04:43:7B:19:13:A8:4D:90:CE:7B:46:9E:18:70:DE:15:D8:32:A0:24:71:EB:E4:7D:9E:40:17",
+        "4D:26:06:82:77:9C:E9:29:B3:E9:9B:E1:7E:80:C9:2C:9B:DB:AA:AA:90:50:69:F2:6B:92:5B:BB:94:2E:B8:8B"
+      ]
+    }
+  }
+]
